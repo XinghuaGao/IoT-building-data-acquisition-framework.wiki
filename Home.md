@@ -5,7 +5,7 @@ This is a project in which the team proposes an IoT-enabled data acquisition fra
 
 ## Project Team and Contributors
 
-[Dr. Xinghua Gao](https://www.raygaoai.com/)
+[Dr. Xinghua Gao](http://www.raygaoai.com/)
 
 [Sheik Murad Hassan Anik] (https://www.linkedin.com/in/anik801/)
 
